@@ -1,0 +1,21 @@
+
+# Local settings, credentials and generated files
+.env
+*.env
+.env.*
+keyfile.py
+*.pem
+*.key
+*.log
+*.bak
+*.zip
+*.whl
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+*.db
+*.sqlite*
+*.pth
+*.mp4
+*.wav
