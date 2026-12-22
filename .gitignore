@@ -19,3 +19,11 @@ node_modules/
 *.pth
 *.mp4
 *.wav
+chatterbox-env/
+Wav2Lip/
+samples/
+temp/
+outputs/
+*.avi
+*.mov
+*.mp3

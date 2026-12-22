@@ -1,4 +1,6 @@
-# LipSyncIt Voice Generation System
+# Voice generation experiments
+
+The current desktop entry point uses [Chatterbox](modules/chatterbox_generator.py) directly. See the [setup guide](README.md) for the required environment. The notes below describe the alternative [voice generator](modules/voice_generator.py).
 
 ## Overview
 
